@@ -1,5 +1,3 @@
-Welcome to the HollerApp wiki!
-
 API Documentation- 
 
 Tag API - 
