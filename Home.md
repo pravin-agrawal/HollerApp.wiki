@@ -1,21 +1,21 @@
 Welcome to the HollerApp wiki!
 
-# API Documentation- 
+# API Documentation-# 
 
-## Tag API - 
-1. ### For Search - /tag/search-char-more-than-3
-### Description:  This will be used where search will be performed based on tags and here no limit off tags suggestions
-`Example: `
-`[`
-    `{`
-        `"id": 2,`
-        `"name": "Tag Name 1"        `
-    `},`
-    `{`
-        `"id": 3,`
-        `"name": "Tag Name 2"        `
-    `}`
-`]`
+## Tag API - ##
+1. ### For Search -### /tag/search-char-more-than-3
+### Description:###  This will be used where search will be performed based on tags and here no limit off tags suggestions
+`Example: 
+[
+    {
+        "id": 2,
+        "name": "Tag Name 1"        
+    },
+    {
+        "id": 3,
+        "name": "Tag Name 2"        
+    }
+]`
 
 1. With Limit Search (Second option will be limit)- /tag/10/search-char-more-than-3
 Example: 
